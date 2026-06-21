@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "mundoz_skins_client",
+  "version": "${version}",
+  "name": "MundoZ Skins",
+  "description": "Sincroniza skins do launcher entre jogadores do MundoZ.",
+  "authors": ["Amadeu"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.amadeu.mundozskins.MundoZSkinsClient"
+    ],
+    "server": [
+      "com.amadeu.mundozskins.MundoZSkinsServer"
+    ]
+  },
+  "mixins": [
+    "mundoz_skins_client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

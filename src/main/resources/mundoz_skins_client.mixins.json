@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.amadeu.mundozskins.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "SkinManagerMixin",
+    "AbstractClientPlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
